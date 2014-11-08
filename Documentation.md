@@ -20,8 +20,7 @@ the information of interest can be obtained from [DBpedia](http://wiki.dbpedia.o
  [Freebase](https://developers.google.com/freebase/). The application will
 offer suggestions that take into account the fashion proclivity, the season, or different
  preferences that the user has. Moreover, the user will be able to receive information 
-regarding the purchasing of different items of interest, taking into account
- the its geographic localization.
+regarding the purchasing of different items of interest, taking into account its geographic localization.
 
 **Keywords**: project, infoiasi, wade, web, fii, uaic, semantic. 
 
