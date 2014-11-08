@@ -27,4 +27,6 @@ regarding the purchasing of different items of interest, taking into account its
 
 # Bibliography
 
+***
+
 To complete
