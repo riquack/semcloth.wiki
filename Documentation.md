@@ -5,7 +5,7 @@
 #### The team:
 
     Iordan C. Rață (iordan.rata@info.uaic.ro);
-    Amariei G. Daniel (daniel.g.amariei@gmail.com).
+    Daniel G. Amariei (daniel.g.amariei@gmail.com).
 
 Students at The Faculty of Computer Science, "Alexandru Ioan Cuza University" , Iași, Romania.
 
