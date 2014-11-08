@@ -24,3 +24,7 @@ regarding the purchasing of different items of interest, taking into account its
 
 **Keywords**: project, infoiasi, wade, web, fii, uaic, semantic. 
 
+
+# Bibliography
+
+To complete
