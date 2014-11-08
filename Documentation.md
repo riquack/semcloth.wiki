@@ -7,7 +7,7 @@
     Iordan C. Rață (iordan.rata@info.uaic.ro);
     Amariei G. Daniel (daniel.g.amariei@gmail.com).
 
-Students at The Faculty of Computer Science, > Alexandru Ioan Cuza University> , Iași, Romania.
+Students at The Faculty of Computer Science, "Alexandru Ioan Cuza University" , Iași, Romania.
 
 
 #### Project Description
@@ -23,5 +23,5 @@ offer suggestions that take into account the fashion proclivity, the season, or 
 regarding the purchasing of different items of interest, taking into account
  the its geographic localization.
 
-
+**Keywords**: project, infoiasi, wade, web, fii, uaic, semantic. 
 
