@@ -24,19 +24,19 @@ regarding the purchasing of different items of interest, taking into account its
 
 **Keywords**: project, infoiasi, wade, web, fii, uaic, semantic. 
 
-## Functional Requirements
+### Functional Requirements
 
-## Non-functional Requirements
+### Non-functional Requirements
 
 #Software Design
 
-## Software Architecture
+### Software Architecture
 
-### REST API
+#### REST API
 
-##Sketches
+###Sketches
 
-## Prototypes
+### Prototypes
 
 # Implementation
 
