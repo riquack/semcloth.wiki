@@ -10,7 +10,7 @@
 Students at The Faculty of Computer Science, "Alexandru Ioan Cuza University" , Iași, Romania.
 
 
-#### Project Description
+# Requirements
 
 Some people have difficulties when choosing the right vestment for 
 a certain type of event (_i.e._, interview, dinner party, show, etc.).
@@ -24,6 +24,29 @@ regarding the purchasing of different items of interest, taking into account its
 
 **Keywords**: project, infoiasi, wade, web, fii, uaic, semantic. 
 
+## Functional Requirements
+
+## Non-functional Requirements
+
+#Software Design
+
+## Software Architecture
+
+### REST API
+
+##Sketches
+
+## Prototypes
+
+# Implementation
+
+# Testing
+
+# Deployment
+
+# Maintenance
+
+# Evolution
 
 # Bibliography
 
