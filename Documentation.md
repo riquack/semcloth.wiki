@@ -42,14 +42,14 @@ Click on the image to see it at full size.
 Click on the image to see it at full size.
 
 <a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg">
-<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg" alt="An image depicting an user interface that displays a list of items." />
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg" alt="An image depicting an user interface that displays a list of items." width="300px" height="450px" />
 </a>
 
 
 Click on the image to see it at full size.
 
 <a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg">
-<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg" alt="An image that depicts an user interface that displays a screen with various details regarding an item.">
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg" alt="An image that depicts an user interface that displays a screen with various details regarding an item." width="300px" height="450px" />
 </a>
 
 ### Functional Requirements
