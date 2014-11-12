@@ -1,5 +1,11 @@
 ### Several notes regarding project development.
 
+* Putem oferi utilizatorului optiunea de a asocia si o poza -- eventual facuta de el -- articolului vestimentar introduct in garderoba sa. Apoi ii cerem detalii despre el, iar noi in spate facem inferente pe baza caracteristicilor (metadatele), si ii aratam poza, sa fie cat mai sugestiv.
+
+* Entailnment regimes: http://www.w3.org/TR/rdf11-mt/
+
+* SPARQL Entailnment regimes: http://www.w3.org/TR/sparql11-entailment/
+
 * Obtain info about the user: geolocation -- ontology for this, obtain current season based on his geolocation, age, sex, culture, etc.;
 
 * Data modelling; 
