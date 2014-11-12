@@ -65,7 +65,7 @@ Click on the image to see it at full size.
 
 ### Non-functional Requirements
 
-## Software Architecture
+## Software Design
 
 ### Data Modelling
 The first step in developing the application requires involves defining the data model(s). 
@@ -81,6 +81,14 @@ The first thing that need to be modeled in our application is a _clothing item_.
 Going a step further, we need to model the wardrobe for a user. In essence, an wardrobe will contain a set of clothing items, which are in fact represented by a set of RDF assertions. As such, an wardrobe will be represented by a _Named RDF Graph_, which will be identified uniquely to correspond to the ID of the user. This will enable us to infer recommendation for a user taking into account only the clothing items relevant to him -- those that constitute his wardrobe. Following, we depict the modelling of the wardrobe:
 
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/wardrobe.png" alt="An image depicting the representation of an wardrobe as a Named RDF Graph." />
+
+3. All the Wardrobes
+The final step in modelling the data is the conceptual representation of the wardrobes for all the users. Since each user has its wardrobe store in a Named RDF Graph, this naturally leads to the concept of _RDF Dataset_, which is comprised by zero or more Named RDF Graph an at most an unnamed one. As such, and the RDF Dataset will be comprised by all the wardrobes the users of our application have. Following, we depict the modelling of all the wardrobes:
+
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/all-the-wardrobes.png" alt="An image depicting the representation of all the wardrobes as an RDF Dataset." />
+
+
+### Software Architecture
 
 ### REST API
 
