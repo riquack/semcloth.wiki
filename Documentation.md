@@ -39,6 +39,18 @@ Click on the image to see it at full size.
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg" alt="An image depicting the flow the user has to follow when he uses the application for the first time." width="300px" height="450px"/>
 </a>
 
+Click on the image to see it at full size.
+
+<a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg">
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg" alt="An image depicting an user interface that displays a list of items." />
+</a>
+
+
+Click on the image to see it at full size.
+
+<a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg">
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg" alt="An image that depicts an user interface that displays a screen with various details regarding an item.">
+</a>
 
 ### Functional Requirements
 
