@@ -51,7 +51,7 @@ Click on the image to see it at full size.
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg" alt="An image depicting an user interface that displays a list of items." width="300px" height="450px" />
 </a>
 
-#### Recommendation details and Wardrobe configuration
+#### Recommendation Details and Wardrobe Configuration
 In the first screen, we present the information the user sees for a specific recommendation. The left side of the screen presents to the user the recommended clothing items -- according to his preferences --, while the right side presents a map on which the user has available various location at which he can go shopping for various clothing items that might be of interest to him.
 
 The second screen presents to the user the possibility to configure his wardrobe (_i.e._, add or remove clothing items).
