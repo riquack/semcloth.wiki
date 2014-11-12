@@ -16,6 +16,7 @@
 
 * The information regarding the wardrobe of an user will be stored in an Named RDF Graph, all the wardrobes (of all the users) forming an RDF dataset;
 
+* SPARQL+ has add, modify and delete capabilitiesș
 * Pay attention to non-functional aspects:
  * scalability considerations (horizontal especially);
  * caching;
