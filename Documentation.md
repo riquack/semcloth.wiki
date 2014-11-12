@@ -71,10 +71,6 @@ Click on the image to see it at full size.
 
 #### REST API
 
-###Sketches
-
-### Prototypes
-
 # Implementation
 
 # Testing
