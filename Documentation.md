@@ -31,7 +31,11 @@ In this sub-section we will provide some use-cases regarding possible uses of th
 #### First Usage Flow
 
 The following sketch depicts the flow of the user when he uses the application for the first time.
+In this use-case, the user has to complete the following three steps:
 
+1. Provide relevant account details, or link the account to an existing ID;
+2. Provide relevant information about him: age, sex, culture, geographical location, etc.;
+3. Configure his wardrobe: (s)he needs to add the clothing items that constitute the wardrobe.
 
 Click on the image to see it at full size.
 
