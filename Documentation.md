@@ -75,7 +75,7 @@ The first thing that need to be modeled in our application is a _clothing item_.
 
 <img src="https://raw.githubusercontent.com/riquack/semcloth/master/wiki-resources/images/clothing-item.png" alt="An image representing the and RDF assertion for a clothing item." />
 
-Here, **clothing item** is represented by things like: shoes, skirt, shirt, jeans, etc. Each clothing item can have different **characteristics** like: fabrics, color, size, texture, manufacturer, etc. In the end, we have a **value** for each characteristic of the clothing item -- the value can be both literal and a resource like: _red_ or _<http://dbpedia.org/resource/Red>_ for the color characteristic, and similar.
+Here, **clothing item** is represented by things like: shoes, skirt, shirt, jeans, etc. Each clothing item can have different **characteristics** like: fabrics, color, size, texture, manufacturer, etc. In the end, we have a **value** for each characteristic of the clothing item -- the value can be both literal or resource like: _red_ or _<http://dbpedia.org/resource/Red>_ for the color characteristic, and similar.
 
 ### Software Architecture
 
