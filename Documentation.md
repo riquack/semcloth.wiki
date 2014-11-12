@@ -33,7 +33,8 @@ In this sub-section we will provide some use-cases regarding possible uses of th
 The following sketch depicts the flow of the user when he uses the application for the first time.
 
 
-<a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg" alt="Click to see the image at full size.">
+Click on the image to see it at full size.
+<a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg">
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg" alt="An image depicting the flow the user has to follow when he uses the application for the first time." width="300px" height="450px" align="center"/>
 </a>
 
