@@ -65,23 +65,23 @@ Click on the image to see it at full size.
 
 ### Non-functional Requirements
 
-#Software Design
+##Software Design
 
 ### Software Architecture
 
 #### REST API
 
-# Implementation
+## Implementation
 
-# Testing
+## Testing
 
-# Deployment
+## Deployment
 
-# Maintenance
+## Maintenance
 
-# Evolution
+## Evolution
 
-# Bibliography
+## Bibliography
 
 1. ***, Dr. Sabin-Corneliu Buraga, FII, UAIC. _Web Application Development_. http://profs.info.uaic.ro/~busaco/teach/courses/wade/;
 
