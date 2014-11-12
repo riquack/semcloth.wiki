@@ -87,8 +87,6 @@ Click on the image to see it at full size.
 
 # Bibliography
 
-***
-
 1. ***, Dr. Sabin-Corneliu Buraga, FII, UAIC. _Web Application Development_. http://profs.info.uaic.ro/~busaco/teach/courses/wade/;
 
 2. ***, MKBERGMAN.COM, AI3:::Adaptive Information Adaptive Innovation Adaptive Infrastructure. _A decade in the Trenches of the Semantic Web_. http://www.mkbergman.com/1771/a-decade-in-the-trenches-of-the-semantic-web/;
