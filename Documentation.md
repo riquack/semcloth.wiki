@@ -29,7 +29,6 @@ regarding the purchasing of different items of interest, taking into account its
 In this sub-section we will provide some use-cases regarding possible uses of the application.
 
 #### First Usage Flow
-
 The following sketch depicts the flow of the user when he uses the application for the first time.
 In this use-case, the user has to complete the following three steps:
 
@@ -42,6 +41,9 @@ Click on the image to see it at full size.
 <a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg">
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg" alt="An image depicting the flow the user has to follow when he uses the application for the first time." width="300px" height="450px"/>
 </a>
+
+#### Clothing Recommendations
+In this use-case we depict the mode of interaction when the users wants to obtains a list of recommendations. In the first screen, on the right, the user is able to see the list of recommended items, according to the selected criteria. The options according to which the user can obtain recommendations are presented in more detail in the second screen. Here, the user has several options from which he can select: _event_, _style preferences_, _weather & season_ and _trends_.
 
 Click on the image to see it at full size.
 
