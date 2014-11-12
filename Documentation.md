@@ -66,4 +66,6 @@ regarding the purchasing of different items of interest, taking into account its
 
 7. W3.ORG, Dan Brickley et al. _RDF Schema 1.1_. http://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/;
 
-8. Channu Kambalyal (Prepared By). _3-Tier Architecture_.
+8. Channu Kambalyal (Prepared By). _3-Tier Architecture_ș
+
+9. ***, LINKEDDATATOOLS.COM. _Introducing Linked Data And The Semantic Web_. http://www.linkeddatatools.com/semantic-web-basics/;
