@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 #### The team:
 
@@ -8,7 +8,7 @@
 Students at The Faculty of Computer Science (FII), "Alexandru Ioan Cuza University" (UAIC), Iași, Romania.
 
 
-# Requirements
+## Requirements
 
 Some people have difficulties when choosing the right vestment for 
 a certain type of event (_i.e._, interview, dinner party, show, etc.).
