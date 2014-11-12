@@ -1,7 +1,5 @@
 # Introduction
 
-***
-
 #### The team:
 
     Iordan C. Rață (iordan.rata@info.uaic.ro);
