@@ -1,5 +1,7 @@
 ### Several notes regarding project development.
 
+* Recomandari privind modul de intretinere a hainelor.
+
 * Putem oferi utilizatorului optiunea de a asocia si o poza -- eventual facuta de el -- articolului vestimentar introduct in garderoba sa. Apoi ii cerem detalii despre el, iar noi in spate facem inferente pe baza caracteristicilor (metadatele), si ii aratam poza, sa fie cat mai sugestiv.
 
 * Entailnment regimes: http://www.w3.org/TR/rdf11-mt/
