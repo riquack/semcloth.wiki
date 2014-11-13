@@ -121,7 +121,9 @@ This API will be used to obtain information about nearby store for a particular 
 
 ### Software Architecture
 
-The system will be structured according to an N-Tier Architecture, according to the following graphical representation.
+The system will be structured according to an N-Tier Architecture, according to the following graphical representation:
+
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/architecture.png" alt="An image depicting the architecture of the system." />
 
 ### REST API
 http://tinyurl.com/semcloth-raml
