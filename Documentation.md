@@ -71,14 +71,14 @@ Click on the image to see it at full size.
 The first step in developing the application requires involves defining the data model(s). 
 
 1. A clothing item
-The first thing that need to be modeled in our application is a _clothing item_. Each clothing item that the users adds to its wardrobe will be represents as an _RDF assertion_ of the form: 
+    The first thing that need to be modeled in our application is a _clothing item_. Each clothing item that the users adds to its wardrobe will be represents as an _RDF assertion_ of the form: 
 
     <img src="https://raw.githubusercontent.com/riquack/semcloth/master/wiki-resources/images/clothing-item.png" alt="An image representing the and RDF assertion for a clothing item." />
 
     Here, **clothing item** is represented by things like: shoes, skirt, shirt, jeans, etc. Each clothing item can have different **characteristics** like: fabrics, color, size, texture, manufacturer, etc. In the end, we have a **value** for each characteristic of the clothing item -- the value can be both literal or resource like: _red_ or _<http://dbpedia.org/resource/Red>_ for the color characteristic, and similar.
 
 2. The Wardrobe
-Going a step further, we need to model the wardrobe for a user. In essence, an wardrobe will contain a set of clothing items, which are in fact represented by a set of RDF assertions. As such, an wardrobe will be represented by a _Named RDF Graph_, which will be identified uniquely to correspond to the ID of the user. This will enable us to infer recommendation for a user taking into account only the clothing items relevant to him -- those that constitute his wardrobe. Following, we depict the modelling of the wardrobe:
+    Going a step further, we need to model the wardrobe for a user. In essence, an wardrobe will contain a set of clothing items, which are in fact represented by a set of RDF assertions. As such, an wardrobe will be represented by a _Named RDF Graph_, which will be identified uniquely to correspond to the ID of the user. This will enable us to infer recommendation for a user taking into account only the clothing items relevant to him -- those that constitute his wardrobe. Following, we depict the modelling of the wardrobe:
 
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/wardrobe.png" alt="An image depicting the representation of an wardrobe as a Named RDF Graph." />
 
