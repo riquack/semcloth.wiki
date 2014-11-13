@@ -1,6 +1,6 @@
-+[Introduction](https://github.com/riquack/semcloth/wiki/Documentation#introduction)
++ [Introduction](https://github.com/riquack/semcloth/wiki/Documentation#introduction)
 
-+[Requirements](https://github.com/riquack/semcloth/wiki/Documentation#requirements)
++ [Requirements](https://github.com/riquack/semcloth/wiki/Documentation#requirements)
 
 +[Software Design](https://github.com/riquack/semcloth/wiki/Documentation#software-design)
 
