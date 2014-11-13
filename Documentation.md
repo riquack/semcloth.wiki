@@ -1,12 +1,10 @@
-<ul style="list-style: none;">
-    <li><a href=""https://github.com/riquack/semcloth/wiki/Documentation#introduction>Introduction</a></li>
-    <li><a href="https://github.com/riquack/semcloth/wiki/Documentation#requirements">Requirements</a></li>
-    <li>
-        <ul style="list-style-type: none">
-            <li><a href="https://github.com/riquack/semcloth/wiki/Documentation#use-cases">Use Cases</a></li>
-        </ul>
-    </li>
-</ul>
+[Introduction](https://github.com/riquack/semcloth/wiki/Documentation#introduction)
+
+[Requirements](https://github.com/riquack/semcloth/wiki/Documentation#requirements)
+
+[Software Design](https://github.com/riquack/semcloth/wiki/Documentation#software-design)
+
+[Bibliogaphy](https://github.com/riquack/semcloth/wiki/Documentation#software-design)
 
 ## Introduction
 
