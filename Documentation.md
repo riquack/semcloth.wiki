@@ -70,6 +70,8 @@ Click on the image to see it at full size.
 ### Data Modelling
 The first step in developing the application requires involves defining the data model(s). 
 
+#### Internal data
+
 **1. A clothing item**
 
 The first thing that need to be modeled in our application is a _clothing item_. Each clothing item that the users adds to its wardrobe will be represents as an _RDF assertion_ of the form: 
@@ -90,6 +92,13 @@ The final step in modelling the data is the conceptual representation of the war
 
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/all-the-wardrobes.png" alt="An image depicting the representation of all the wardrobes as an RDF Dataset." />
 
+#### External Data
+
+**1. Clothes ontology**
+
+In order to be able to make clothing recommendations to the user, we need to develop an ontology that takes into consideration the various hierarchical and relational aspects of the clothes. For example: the events at which a particular class of clothing items can be used, weather restrictions for certain types of fabrics (_e.g._, cashmere, silk, etc.), and similar considerations. 
+
+The ontology also need to reflect the existing vocabulary that we can use when the users adds clothing items to his wardrobe. 
 
 ### Software Architecture
 
