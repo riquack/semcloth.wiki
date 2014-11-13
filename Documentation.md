@@ -69,9 +69,9 @@ Click on the image to see it at full size.
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg" alt="An image that depicts an user interface that displays a screen with various details regarding an item." width="300px" height="450px" />
 </a>
 
-### Functional Requirements
+#### Functional Requirements
 
-### Non-functional Requirements
+#### Non-functional Requirements
 
 ## Software Design
 
