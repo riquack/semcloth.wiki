@@ -72,7 +72,7 @@ The first step in developing the application requires involves defining the data
 
 **A clothing item**
 
-    The first thing that need to be modeled in our application is a _clothing item_. Each clothing item that the users adds to its wardrobe will be represents as an _RDF assertion_ of the form: 
+The first thing that need to be modeled in our application is a _clothing item_. Each clothing item that the users adds to its wardrobe will be represents as an _RDF assertion_ of the form: 
 
     <img src="https://raw.githubusercontent.com/riquack/semcloth/master/wiki-resources/images/clothing-item.png" alt="An image representing the and RDF assertion for a clothing item." />
 
