@@ -1,4 +1,4 @@
-<ul style="list-style: none">
+<ul style="list-style: none;">
     <li><a href=""https://github.com/riquack/semcloth/wiki/Documentation#introduction>Introduction</a></li>
     <li><a href="https://github.com/riquack/semcloth/wiki/Documentation#requirements">Requirements</a></li>
     <li>
