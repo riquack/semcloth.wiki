@@ -102,10 +102,11 @@ The ontology will also act as a binder between existing -- external -- ontologie
 
 #### External Data
 
-**Clothes Semantic Web**
-This is an ontology that models various aspects regarding clothing items.
+**Clothing Items Ontology**
 
-**GeoNames**
+We did not find one yet.
+
+**GeoNames Ontology**
 
 We can use this ontology in order to add semantic information to our data from a geographical standpoint. This will entail us to make recommendation that are nearby of the user, take into consideration to season in the respective location an similar aspects.
 
