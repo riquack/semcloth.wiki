@@ -85,6 +85,7 @@ Going a step further, we need to model the wardrobe for a user. In essence, an w
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/wardrobe.png" alt="An image depicting the representation of an wardrobe as a Named RDF Graph." />
 
 **3. All the Wardrobes**
+
 The final step in modelling the data is the conceptual representation of the wardrobes for all the users. Since each user has its wardrobe store in a Named RDF Graph, this naturally leads to the concept of _RDF Dataset_, which is comprised by zero or more Named RDF Graph an at most an unnamed one. As such, and the RDF Dataset will be comprised by all the wardrobes the users of our application have. Following, we depict the modelling of all the wardrobes:
 
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/all-the-wardrobes.png" alt="An image depicting the representation of all the wardrobes as an RDF Dataset." />
