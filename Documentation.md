@@ -92,13 +92,31 @@ The final step in modelling the data is the conceptual representation of the war
 
 <img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/all-the-wardrobes.png" alt="An image depicting the representation of all the wardrobes as an RDF Dataset." />
 
-#### External Data
-
-**1. Clothes ontology**
+**4. Clothes ontology**
 
 In order to be able to make clothing recommendations to the user, we need to develop an ontology that takes into consideration the various hierarchical and relational aspects of the clothes. For example: the events at which a particular class of clothing items can be used, weather restrictions for certain types of fabrics (_e.g._, cashmere, silk, etc.), and similar considerations. 
 
 The ontology also need to reflect the existing vocabulary that we can use when the users adds clothing items to his wardrobe. 
+
+The ontology will also act as a binder between existing -- external -- ontologies, in order to provide a common framework in which we can make inferences.
+
+#### External Data
+
+**Clothes Semantic Web**
+This is an ontology that models various aspects regarding clothing items.
+
+**GeoNames**
+
+We can use this ontology in order to add semantic information to our data from a geographical standpoint. This will entail us to make recommendation that are nearby of the user, take into consideration to season in the respective location an similar aspects.
+
+**Maps Image APIs**
+
+We will use this APIs to embed a Google Maps image in order to pinpoint the locations of the stores recommended to the user.
+
+**Places API**
+
+This API will be used to obtain information about nearby store for a particular geographical location.
+
 
 ### Software Architecture
 
