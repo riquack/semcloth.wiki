@@ -1,8 +1,8 @@
-<ul list-style-type="none">
+<ul style="list-style-type: none">
     <li><a href=""https://github.com/riquack/semcloth/wiki/Documentation#introduction>Introduction</a></li>
     <li><a href="https://github.com/riquack/semcloth/wiki/Documentation#requirements">Requirements</a></li>
     <li>
-        <ul list-style-type="none">
+        <ul style="list-style-type: none">
             <li><a href="https://github.com/riquack/semcloth/wiki/Documentation#use-cases">Use Cases</a></li>
         </ul>
     </li>
