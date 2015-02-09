@@ -3,3 +3,4 @@
 3. [Software design](https://github.com/riquack/semcloth/wiki/Software-design)
  1. [Data modelling](https://github.com/riquack/semcloth/wiki/Software-design#data-modelling)
  2. [Software architecture](https://github.com/riquack/semcloth/wiki/Software-design#software-architecture)
+4. [Bibliography](https://github.com/riquack/semcloth/wiki/Bibliography)
