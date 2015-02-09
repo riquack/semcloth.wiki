@@ -11,3 +11,43 @@ offer suggestions that take into account the fashion proclivity, the season, or 
 regarding the purchasing of different items of interest, taking into account its geographic localization.
 
 **Keywords**: project, infoiasi, wade, web, fii, uaic, semantic, rdf, sparql. 
+
+### Use cases
+
+In this sub-section we will provide some use-cases regarding possible uses of the application.
+
+#### First Usage Flow
+The following sketch depicts the flow of the user when he uses the application for the first time.
+In this use-case, the user has to complete the following three steps:
+
+1. Provide relevant account details, or link the account to an existing ID;
+2. Provide relevant information about him: age, sex, culture, geographical location, etc.;
+3. Configure his wardrobe: (s)he needs to add the clothing items that constitute the wardrobe.
+
+Click on the image to see it at full size.
+
+<a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg">
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg" alt="An image depicting the flow the user has to follow when he uses the application for the first time." width="300px" height="450px"/>
+</a>
+
+#### Clothing Recommendations
+In this use-case we depict the mode of interaction when the users wants to obtains a list of recommendations. In the first screen, on the right, the user is able to see the list of recommended items, according to the selected criteria. The options according to which the user can obtain recommendations are presented in more detail in the second screen. Here, the user has several options from which he can select: **event**, **style preferences**, **weather & season** and **trends**.
+
+Click on the image to see it at full size.
+
+<a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg">
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/clothing-recommendations.jpg" alt="An image depicting an user interface that displays a list of items." width="300px" height="450px" />
+</a>
+
+#### Recommendation Details and Wardrobe Configuration
+In the first screen, we present the information the user sees for a specific recommendation. The left side of the screen presents to the user the recommended clothing items -- according to his preferences --, while the right side presents a map on which the user has available various location at which he can go shopping for various clothing items that might be of interest to him.
+
+The second screen presents to the user the possibility to configure his wardrobe (_i.e._, add or remove clothing items).
+
+
+Click on the image to see it at full size.
+
+<a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg">
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/recommendation-details.jpg" alt="An image that depicts an user interface that displays a screen with various details regarding an item." width="300px" height="450px" />
+</a>
+
