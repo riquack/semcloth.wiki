@@ -1,6 +1,6 @@
 **Semantic Clothing Ontologt**
 
-For the purpose of developing the _Ontology_ for or project, we have used various external _vocabularies/ontologies/datasets_, including:
+For the purpose of developing the _Ontology_ for our project, we have used various external _vocabularies/ontologies/datasets_, including:
 * [DBpedia](http://dbpedia.org/About);
 * [Dublin Core Metada Initiative](http://dublincore.org/);
 *[Semantically-Interlinked Online Communities](http://rdfs.org/sioc/spec/) (for the moment just one term).
