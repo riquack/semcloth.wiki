@@ -4,4 +4,5 @@
  1. [Data modelling](https://github.com/riquack/semcloth/wiki/Software-design#data-modelling)
  2. [Software architecture](https://github.com/riquack/semcloth/wiki/Software-design#software-architecture)
 4. [The Ontology](https://github.com/riquack/semcloth/wiki/Ontology)
+4. [The REST API](https://github.com/riquack/semcloth/wiki/RestAPI)
 5. [Bibliography](https://github.com/riquack/semcloth/wiki/Bibliography)
