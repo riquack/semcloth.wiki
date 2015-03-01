@@ -1,0 +1,1 @@
+[Towards the Semantic Clothing REST API](http://htmlpreview.github.io/?https://github.com/riquack/semcloth/blob/master/wiki-resources/raml/SemCloth.html)
