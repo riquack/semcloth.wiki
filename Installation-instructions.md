@@ -17,4 +17,4 @@ In order to test the application you need to perform the following steps:
  3. _run_.
 
 #### Start using the application ####
-1. Open the following URL in a browser: http://localhost:9000/semcloth/login.html.
+1. Open the following URL in a browser: _http://localhost:9000/semcloth/login.html_.
