@@ -5,5 +5,5 @@
  2. [Software architecture](https://github.com/riquack/semcloth/wiki/Software-design#software-architecture)
 4. [The Ontology](https://github.com/riquack/semcloth/wiki/Ontology)
 5. [The REST API](https://github.com/riquack/semcloth/wiki/RestAPI)
-6. [The REST API](https://github.com/riquack/semcloth/wiki/Installation-instructions)
+6. [Installation instructions](https://github.com/riquack/semcloth/wiki/Installation-instructions)
 7. [Bibliography](https://github.com/riquack/semcloth/wiki/Bibliography)
