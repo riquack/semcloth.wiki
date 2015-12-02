@@ -27,7 +27,7 @@ In this use-case, the user has to complete the following three steps:
 Click on the image to see it at full size.
 
 <a href="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg">
-<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg" alt="An image depicting the flow the user has to follow when he uses the application for the first time." width="300px" height="450px"/>
+<img src="https://github.com/riquack/semcloth/blob/master/wiki-resources/images/first-uage-flow.jpg" alt="An image depicting the flow the user has to follow when he uses the application for the first time." width="800px" height="300px"/>
 </a>
 
 #### Clothing Recommendations
