@@ -1,4 +1,4 @@
-**Semantic Clothing Ontologt**
+**Semantic Clothing Ontology**
 
 In order to develope the _Ontology_ for our project, we have used various external _vocabularies/ontologies/datasets_, including:
 * [DBpedia](http://dbpedia.org/About);
